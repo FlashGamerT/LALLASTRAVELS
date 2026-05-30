@@ -1,0 +1,6 @@
+{
+  "name": "Lallas Tours & Travels",
+  "description": "Premium tourist bus operator and customized tour planners based in Malappuram, Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
